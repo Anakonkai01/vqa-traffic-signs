@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "num_images": {
+    "train": 2193,
+    "val": 272,
+    "test": 271
+  },
+  "num_qa": {
+    "train": 104146,
+    "val": 12944,
+    "test": 12966
+  },
+  "qa_per_image": {
+    "min": 23,
+    "mean": 47.53508771929825,
+    "max": 96
+  },
+  "question_type_distribution": {
+    "yes_no": 16398,
+    "count": 16398,
+    "sign_type": 16398,
+    "color": 16398,
+    "shape": 16398,
+    "location": 16373,
+    "attribute": 15295,
+    "negative": 16398
+  },
+  "answer_type_distribution": {
+    "yes_no": 32796,
+    "number": 16398,
+    "other": 80862
+  },
+  "yes_no_ratio": 0.2521682967337147,
+  "errors": [],
+  "warnings": []
+}

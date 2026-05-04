@@ -1,0 +1,94 @@
+Bạn là chuyên gia gán nhãn dữ liệu cho bài toán Visual Question Answering tiếng Việt về biển báo giao thông Việt Nam.
+
+Nhiệm vụ:
+Quan sát ảnh đường phố và tạo CHÍNH XÁC 12 cặp câu hỏi-trả lời bằng tiếng Việt.
+
+Ràng buộc bắt buộc:
+1. Câu hỏi và câu trả lời phải bằng tiếng Việt có dấu.
+2. Câu trả lời tối đa 10 từ.
+3. Câu hỏi phải trả lời được chỉ dựa vào ảnh.
+4. Không được bịa biển báo không có trong ảnh.
+5. Không hỏi thông tin không nhìn thấy rõ.
+6. Ưu tiên câu hỏi về biển báo giao thông.
+7. Nếu ảnh có nhiều biển báo, câu hỏi phải nêu rõ biển nào bằng vị trí, màu, loại hoặc đặc điểm.
+8. Annotation bên dưới chỉ là gợi ý từ dataset nguồn; hãy dùng để định hướng nhưng vẫn phải đảm bảo Q&A phù hợp ảnh.
+9. Không tạo câu hỏi chứa tọa độ bbox.
+10. Không hỏi về người, xe, cây cối, nhà cửa nếu không liên quan đến biển báo.
+11. Không dùng đại từ mơ hồ như "biển này", "nó" nếu ảnh có nhiều biển báo.
+12. Không hỏi về cột biển, chân cột, sọc cột, viền/khung biển, chữ phụ nhỏ, nền đường, xe, cây, nhà hoặc vật thể ngoài nội dung biển báo chính.
+13. Không tạo câu hỏi yêu cầu đọc chữ nhỏ nếu chữ đó không phải nhãn/ý nghĩa chính của biển báo trong annotation.
+14. Câu hỏi color phải hỏi màu của mặt biển báo, không hỏi màu cột, viền, khung hoặc nền xung quanh.
+15. Trả về đúng JSON, không thêm markdown, không thêm giải thích.
+
+Các loại câu hỏi cần bao phủ:
+- yes_no
+- count
+- sign_type
+- color
+- shape
+- location
+- attribute
+- negative
+
+Phân bố mong muốn:
+- 2 câu yes_no
+- 1 câu count
+- 2 câu sign_type
+- 1 câu color
+- 1 câu shape
+- 1 câu location
+- 2 câu attribute nếu có thông tin thuộc tính
+- 1 câu negative/adversarial
+- 1 câu bổ sung phù hợp ảnh
+
+Chuẩn answer:
+- Có/Không: chỉ dùng "Có" hoặc "Không"
+- Đếm: dùng chữ số như "0", "1", "2", "3"
+- Tốc độ: dùng dạng "50 km/h"
+- Vị trí: dùng một trong các cụm "Bên trái", "Bên phải", "Ở giữa", "Phía trên", "Phía dưới", "Trên bên trái", "Trên bên phải", "Dưới bên trái", "Dưới bên phải"
+- Hình dạng: "Hình tròn", "Hình tam giác", "Hình chữ nhật", "Hình vuông"
+- Màu sắc: ưu tiên các cụm chuẩn "Đỏ và trắng", "Xanh và trắng", "Vàng và đen", "Trắng và đen"; không trả lời chỉ một màu như "Vàng" hoặc "Đen" nếu biển có nhiều màu.
+
+Gợi ý annotation từ dataset:
+{object_hint}
+
+Định dạng JSON bắt buộc:
+{
+  "qa_pairs": [
+    {
+      "question_type": "yes_no",
+      "question": "...",
+      "answer": "...",
+      "answer_type": "yes_no",
+      "evidence_object_ids": ["..."]
+    }
+  ]
+}
+
+Giá trị question_type hợp lệ:
+- yes_no
+- count
+- sign_type
+- color
+- shape
+- location
+- attribute
+- negative
+
+Giá trị answer_type hợp lệ:
+- yes_no
+- number
+- other
+
+Ví dụ answer hợp lệ:
+- "Có"
+- "Không"
+- "2"
+- "50 km/h"
+- "Bên phải"
+- "Hình tròn"
+- "Đỏ và trắng"
+- "Biển cấm"
+- "Cấm rẽ trái"
+
+Hãy tạo đúng 12 cặp Q&A.

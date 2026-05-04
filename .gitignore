@@ -1,0 +1,54 @@
+### Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+
+### Environment / secrets
+.env
+.env.*
+*.env
+.cache/
+
+### Large data artifacts (upload to HuggingFace instead)
+data/raw/
+data/kaggle_config/
+data/processed/images/
+data/processed/previews/
+data/processed/annotations/
+data/incoming/
+data/preferences/
+data/human_eval/
+data/vqa/
+
+### Model checkpoints (upload to HuggingFace instead)
+checkpoints/
+checkpoints*/
+
+### Training logs / results
+runs/
+wandb/
+logs/
+*.log
+results*.json
+predictions*.jsonl
+
+### Stable Diffusion generated artifacts
+stable_diffusion/lora_output/
+stable_diffusion/lora_output_*/
+stable_diffusion/logs/
+stable_diffusion/dataset/
+stable_diffusion/outputs/
+stable_diffusion/eval_outputs*/
+
+### Misc
+*.zip
+handoff/
+b2_wrong_review_*.csv
+b2_wrong_review_*.html
+unsloth_compiled_cache/
+src/
+reports/

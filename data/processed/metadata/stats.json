@@ -1,0 +1,97 @@
+{
+  "source": "kaggle_vnts",
+  "label_source": "rule_based_auto_filtered_v5_groupfix",
+  "source_drive_file_id": "1NmOYhTeuF5q-GVt4EIMlg9Axd9hRDG3X",
+  "source_archive_sha256": "015a60f3f0460275b9dae3f1dadc925099bd92818656f6bb895528b836e3a17c",
+  "annotation_version": "annotations_rulebased_archive_all_stratified_v5_groupfix",
+  "num_images": {
+    "train": 2193,
+    "val": 272,
+    "test": 271
+  },
+  "num_qa": {
+    "train": 104146,
+    "val": 12944,
+    "test": 12966
+  },
+  "num_objects": {
+    "train": 4377,
+    "val": 544,
+    "test": 545
+  },
+  "objects_per_image": {
+    "min": 1,
+    "mean": 1.9978070175438596,
+    "max": 4
+  },
+  "qa_per_image": {
+    "min": 23,
+    "mean": 47.53508771929825,
+    "max": 96
+  },
+  "question_type_distribution": {
+    "yes_no": 16398,
+    "count": 16398,
+    "sign_type": 16398,
+    "color": 16398,
+    "shape": 16398,
+    "location": 16373,
+    "attribute": 15295,
+    "negative": 16398
+  },
+  "answer_type_distribution": {
+    "yes_no": 32796,
+    "number": 16398,
+    "other": 80862
+  },
+  "answer_gt_10_words": 0,
+  "class_distribution": {
+    "Biển gộp làn đường theo phương tiện": 151,
+    "Chướng ngoại vật phía trước": 76,
+    "Đường có camera giám sát": 14,
+    "Cấm xe sơ-mi rơ-moóc": 81,
+    "Phải đi vòng sang bên phải": 286,
+    "Cấm đi thẳng và rẽ phải": 75,
+    "Chỉ dành cho xe tải*": 117,
+    "Cấm dừng và đỗ xe": 753,
+    "Đường giao nhau (ngã ba bên trái)": 47,
+    "Giao nhau với đường không ưu tiên": 235,
+    "Giới hạn tốc độ (40km/h)": 194,
+    "Chỉ dành cho xe máy*": 25,
+    "Cấm xe hai và ba bánh": 257,
+    "Đường người đi bộ cắt ngang": 250,
+    "Cấm rẽ phải": 183,
+    "Gồ giảm tốc phía trước": 28,
+    "Cấm đỗ xe": 254,
+    "Đi chậm": 351,
+    "Chỗ ngoặt nguy hiểm vòng bên trái": 110,
+    "Chỗ quay xe": 26,
+    "Cấm đi ngược chiều": 298,
+    "Giao nhau với đường sắt có rào chắn": 41,
+    "Đường một chiều": 162,
+    "Cấm ô tô khách và ô tô tải": 66,
+    "Nơi giao nhau chạy theo vòng xuyến": 25,
+    "Cấm rẽ phải và quay đầu": 26,
+    "Cấm rẽ trái": 244,
+    "Cấm quay đầu": 43,
+    "Trẻ em": 36,
+    "Giới hạn chiều cao": 16,
+    "Giao nhau với đường đồng cấp": 33,
+    "Bến xe buýt": 157,
+    "Đường giao nhau (ngã ba bên phải)": 22,
+    "Đường bị thu hẹp về phía trái": 11,
+    "Cấm ô tô quay đầu xe (được rẽ trái)": 16,
+    "Đường bị thu hẹp về phía phải": 29,
+    "Cấm xe tải": 53,
+    "Chỗ ngoặt nguy hiểm vòng bên phải": 69,
+    "Xe tải và xe công*": 1,
+    "Các xe chỉ được rẽ trái": 21,
+    "Cấm ô tô": 22,
+    "Giới hạn tốc độ (60km/h)": 156,
+    "Giới hạn tốc độ (80km/h)": 119,
+    "Cấm rẽ trái và phải": 36,
+    "Cấm rẽ trái và quay đầu xe": 221,
+    "Giới hạn tốc độ (50km/h)": 15,
+    "Cấm mô tô và xe máy": 15
+  }
+}
